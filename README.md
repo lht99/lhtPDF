@@ -55,8 +55,8 @@ Một số chức năng phụ thuộc vào phiên bản ứng dụng và các th
 <!-- LHTPDF_DOWNLOAD_START -->
 | Tệp | Mô tả |
 | --- | --- |
-| [Tải MSI Installer](https://github.com/lht99/lhtPDF/releases/download/26.10.24/lhtPDF-26.10.24-windows-x64.msi) | Cài đặt lhtPDF trên Windows |
-| [Tải Portable ZIP](https://github.com/lht99/lhtPDF/releases/download/26.10.24/lhtPDF-26.10.24-windows-x64-portable.zip) | Giải nén và chạy ứng dụng |
+| [Tải MSI Installer](https://github.com/lht99/lhtPDF/releases/download/26.12.20/lhtPDF-26.12.20-windows-x64.msi) | Cài đặt lhtPDF trên Windows |
+| [Tải Portable ZIP](https://github.com/lht99/lhtPDF/releases/download/26.12.20/lhtPDF-26.12.20-windows-x64-portable.zip) | Giải nén và chạy ứng dụng |
 <!-- LHTPDF_DOWNLOAD_END -->
 
 ### Lưu ý Windows SmartScreen
@@ -68,6 +68,14 @@ Chỉ tải phần mềm từ kho GitHub chính thức hoặc website dự án. 
 ## Lịch sử phát hành
 
 <!-- LHTPDF_RELEASE_HISTORY_START -->
+### [26.12.20](https://github.com/lht99/lhtPDF/releases/tag/26.12.20) — 2026-12-18 (Stable)
+
+- Cập nhật nền tảng lên upstream v0.23.2, sử dụng nguyên bộ font và bản dịch của upstream.
+- Khôi phục icon lhtPDF cổ điển với chữ PDF trắng trên nền đỏ. Icon xuất hiện ngay bên trái nút Home trong cửa sổ ứng dụng.
+- Tinh gọn hộp thoại About. Bỏ mục Contributions, các nhãn thương hiệu cũ và liên kết Discord. Kênh hỗ trợ chính thức là letuan.io.vn.
+- [Tải MSI](https://github.com/lht99/lhtPDF/releases/download/26.12.20/lhtPDF-26.12.20-windows-x64.msi)
+- [Tải Portable ZIP](https://github.com/lht99/lhtPDF/releases/download/26.12.20/lhtPDF-26.12.20-windows-x64-portable.zip)
+
 ### [26.10.24](https://github.com/lht99/lhtPDF/releases/tag/26.10.24) — 2026-10-24 (Stable)
 
 - Windows x64 release based on the PdfCraft v0.13.0 integration.
@@ -83,14 +91,6 @@ Chỉ tải phần mềm từ kho GitHub chính thức hoặc website dự án. 
 - Tối ưu không gian hiển thị theo kích thước cửa sổ.
 - [Tải MSI](https://github.com/lht99/lhtPDF/releases/download/26.10.23/lhtPDF-26.10.23-windows-x64.msi)
 - [Tải Portable ZIP](https://github.com/lht99/lhtPDF/releases/download/26.10.23/lhtPDF-26.10.23-windows-x64-portable.zip)
-
-### [26.10.22](https://github.com/lht99/lhtPDF/releases/tag/26.10.22) — 2026-10-22 (Stable)
-
-- Phiên bản lhtPDF 26.10.22 tập trung cập nhật nhận diện thương hiệu, cải thiện khả năng chỉnh sửa văn bản tiếng Việt trong tài liệu PDF và khắc phục một số lỗ...
-- 1. Cập nhật nhận diện lhtPDF
-- Đồng bộ tên ứng dụng, biểu tượng và thông tin sản phẩm theo thương hiệu lhtPDF.
-- [Tải MSI](https://github.com/lht99/lhtPDF/releases/download/26.10.22/lhtPDF-26.10.22-windows-x64.msi)
-- [Tải Portable ZIP](https://github.com/lht99/lhtPDF/releases/download/26.10.22/lhtPDF-26.10.22-windows-x64-portable.zip)
 <!-- LHTPDF_RELEASE_HISTORY_END -->
 
 ## Hướng dẫn sử dụng
