@@ -55,8 +55,8 @@ Một số chức năng phụ thuộc vào phiên bản ứng dụng và các th
 <!-- LHTPDF_DOWNLOAD_START -->
 | Tệp | Mô tả |
 | --- | --- |
-| [Tải MSI Installer](https://github.com/lht99/lhtPDF/releases/download/26.12.20/lhtPDF-26.12.20-windows-x64.msi) | Cài đặt lhtPDF trên Windows |
-| [Tải Portable ZIP](https://github.com/lht99/lhtPDF/releases/download/26.12.20/lhtPDF-26.12.20-windows-x64-portable.zip) | Giải nén và chạy ứng dụng |
+| [Tải MSI Installer](https://github.com/lht99/lhtPDF/releases/download/26.12.22/lhtPDF-26.12.22-windows-x64.msi) | Cài đặt lhtPDF trên Windows |
+| [Tải Portable ZIP](https://github.com/lht99/lhtPDF/releases/download/26.12.22/lhtPDF-26.12.22-windows-x64-portable.zip) | Giải nén và chạy ứng dụng |
 <!-- LHTPDF_DOWNLOAD_END -->
 
 ### Lưu ý Windows SmartScreen
@@ -68,7 +68,15 @@ Chỉ tải phần mềm từ kho GitHub chính thức hoặc website dự án. 
 ## Lịch sử phát hành
 
 <!-- LHTPDF_RELEASE_HISTORY_START -->
-### [26.12.20](https://github.com/lht99/lhtPDF/releases/tag/26.12.20) — 2026-12-18 (Stable)
+### [26.12.22](https://github.com/lht99/lhtPDF/releases/tag/26.12.22) — 2026-12-18 (Stable)
+
+- Chữ PDF rõ hơn khi đọc và phóng to. Vùng đọc render theo kích thước pixel thực trên màn hình khi có thể, giảm nội suy làm mềm viền chữ.
+- Tùy chỉnh thanh công cụ. Bấm nút + để tìm, thêm hoặc gỡ công cụ. Kéo thả để đổi thứ tự. Nút Xoay trang có sẵn cạnh Crop.
+- Dễ thao tác hơn. Tăng kích thước menu khi bôi đen văn bản, các nút Lưu, In, Tìm kiếm và ba nút cạnh Support. Hộp thoại In có vùng xem trước rộng hơn. Thông b...
+- [Tải MSI](https://github.com/lht99/lhtPDF/releases/download/26.12.22/lhtPDF-26.12.22-windows-x64.msi)
+- [Tải Portable ZIP](https://github.com/lht99/lhtPDF/releases/download/26.12.22/lhtPDF-26.12.22-windows-x64-portable.zip)
+
+### [26.12.20](https://github.com/lht99/lhtPDF/releases/tag/26.12.20) — 2026-12-18 (Pre-release)
 
 - Cập nhật nền tảng lên upstream v0.23.2, sử dụng nguyên bộ font và bản dịch của upstream.
 - Khôi phục icon lhtPDF cổ điển với chữ PDF trắng trên nền đỏ. Icon xuất hiện ngay bên trái nút Home trong cửa sổ ứng dụng.
@@ -83,14 +91,6 @@ Chỉ tải phần mềm từ kho GitHub chính thức hoặc website dự án. 
 - Preserves lhtPDF branding, application identity and interface personalization.
 - [Tải MSI](https://github.com/lht99/lhtPDF/releases/download/26.10.24/lhtPDF-26.10.24-windows-x64.msi)
 - [Tải Portable ZIP](https://github.com/lht99/lhtPDF/releases/download/26.10.24/lhtPDF-26.10.24-windows-x64-portable.zip)
-
-### [26.10.23](https://github.com/lht99/lhtPDF/releases/tag/26.10.23) — 2026-10-22 (Stable)
-
-- Cải tiến thanh công cụ PDF nằm ngang, trực quan hơn.
-- Bố trí các chức năng thuận tiện cho thao tác.
-- Tối ưu không gian hiển thị theo kích thước cửa sổ.
-- [Tải MSI](https://github.com/lht99/lhtPDF/releases/download/26.10.23/lhtPDF-26.10.23-windows-x64.msi)
-- [Tải Portable ZIP](https://github.com/lht99/lhtPDF/releases/download/26.10.23/lhtPDF-26.10.23-windows-x64-portable.zip)
 <!-- LHTPDF_RELEASE_HISTORY_END -->
 
 ## Hướng dẫn sử dụng
